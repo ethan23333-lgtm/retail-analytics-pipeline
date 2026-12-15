@@ -1,0 +1,1 @@
+select product_id, max(product_name) as product_name, sum(case when not is_cancellation then quantity else 0 end) as units_sold, sum(case when not is_cancellation then line_amount else 0 end) as revenue, count(distinct invoice_id) as invoice_count from {{ ref('stg_sales') }} group by 1

@@ -1,0 +1,4 @@
+data/raw/
+target/
+logs/
+__pycache__/
